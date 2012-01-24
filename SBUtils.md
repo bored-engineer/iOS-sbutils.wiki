@@ -1,4 +1,4 @@
-Welcome to the iOS-sbutils wiki!
+Welcome to the SBUtils wiki! Here are links to each of utilities provided by SBUtils:
 
 * [sbalert](https://github.com/innoying/iOS-sbutils/wiki/sbalert)
 * [sbbundleids](https://github.com/innoying/iOS-sbutils/wiki/sbbundleids)
