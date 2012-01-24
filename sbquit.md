@@ -1,0 +1,1 @@
+Quits the running top application.
