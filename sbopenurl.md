@@ -1,0 +1,1 @@
+This binary launches the url that is passed in the first argument.
