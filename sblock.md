@@ -1,0 +1,1 @@
+This binary locks the device.
