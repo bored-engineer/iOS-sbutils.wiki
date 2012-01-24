@@ -1,0 +1,1 @@
+This binary prints all the url schemes of the installed applications.
