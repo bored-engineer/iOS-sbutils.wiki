@@ -1,0 +1,1 @@
+This binary prints out a list of bundle ids of installed applications. It does not have any arguments.
