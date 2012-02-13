@@ -9,3 +9,4 @@
 ## [sbopenurl](https://github.com/innoying/iOS-sbutils/wiki/sbopenurl)
 ## [sbquit](https://github.com/innoying/iOS-sbutils/wiki/sbquit)
 ## [sburlschemes](https://github.com/innoying/iOS-sbutils/wiki/sburlschemes)
+## [sbmedia](https://github.com/innoying/iOS-sbutils/wiki/sbmedia)
