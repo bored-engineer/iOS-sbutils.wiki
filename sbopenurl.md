@@ -1,1 +1,1 @@
-This binary launches the url that is passed in the first argument.
+This binary launches the url that is passed in the first argument. If you receive the error message `Killed: 9`  most likely your URL is invalid. A fix to the error message is being made.
