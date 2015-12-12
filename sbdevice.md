@@ -5,8 +5,6 @@ This binary allows interface with UIDevice. The options are as follows:
 * "-V" Print the system/OS version
 * "-m" Print the localized model
 * "-u" Print the UUID
- 
-### WARNING: printing the UUID no longer works
 * "-o" Print the orientation. It can be one of "Portrait, PortraitUpsideDown, LandscapeLeft, LandscapeRight, FaceUp, FaceDown, Unknown"
 * "-l" Print a double precision battery level
 * "-s" Print the battery state. It can be one of "Full, Charging, Unplugged, Unknown"
